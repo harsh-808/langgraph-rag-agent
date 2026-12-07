@@ -1,0 +1,203 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg: #f8f9fc;
+    --surface: #ffffff;
+    --text: #202124;
+    --muted: #777b85;
+    --border: #e5e7ee;
+    --blue: #4285f4;
+    --purple: #9b72cb;
+}
+
+.stApp {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+#MainMenu, footer {
+    visibility: hidden;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 1050px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3 {
+    font-family: 'Google Sans', 'Inter', sans-serif !important;
+    color: var(--text) !important;
+    letter-spacing: -1px;
+}
+
+p, label, .stMarkdown {
+    color: var(--text);
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #f0f2f8;
+    border-right: 1px solid var(--border);
+}
+
+/* Buttons */
+.stButton > button {
+    background: #e8edfa;
+    color: #315a9e;
+    border: none;
+    border-radius: 30px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: #dce5fa;
+    color: #174ea6;
+    border: none;
+}
+
+/* Chat input */
+[data-testid="stChatInput"] {
+    border-radius: 28px;
+}
+
+[data-testid="stChatInput"] textarea {
+    background: white !important;
+    color: var(--text) !important;
+    border-radius: 24px !important;
+}
+
+/* Chat messages */
+[data-testid="stChatMessage"] {
+    background: transparent;
+    border: none;
+    padding: 1rem 0;
+}
+
+/* Expanders */
+[data-testid="stExpander"] {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] {
+    background: white;
+    border: 1px dashed #c9d2e5;
+    border-radius: 16px;
+    padding: 15px;
+}
+
+/* Dividers */
+hr {
+    border-color: var(--border);
+}
+
+/* Custom welcome heading */
+.welcome-title {
+    font-family: 'Google Sans', sans-serif;
+    font-size: 46px;
+    font-weight: 600;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+        90deg,
+        #4285f4,
+        #9b72cb,
+        #d96570
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.welcome-subtitle {
+    color: #777b85;
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+.gradient-line {
+    height: 4px;
+    width: 90px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #4285f4, #9b72cb);
+}
+
+
+/* ChatGPT-inspired message composer */
+
+[data-testid="stChatInput"] {
+    background: #ffffff !important;
+    border: 1px solid #dadce0 !important;
+    border-radius: 28px !important;
+    padding: 8px 12px !important;
+    box-shadow: 0 4px 18px rgba(60, 64, 67, 0.08);
+}
+
+[data-testid="stChatInput"]:focus-within {
+    border-color: #a8c7fa !important;
+    box-shadow: 0 4px 22px rgba(66, 133, 244, 0.12);
+}
+
+[data-testid="stChatInput"] textarea {
+    background: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-family: 'Inter', sans-serif !important;
+    caret-color: #4285f4 !important;
+}
+
+/* Placeholder color */
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #9aa0a6 !important;
+    opacity: 1;
+}
+
+[data-testid="stChatInput"] button {
+    background: #202124 !important;
+    color: #ffffff !important;
+    border-radius: 50% !important;
+    width: 38px !important;
+    height: 38px !important;
+}
+
+[data-testid="stChatInput"] button:hover {
+    background: #4285f4 !important;
+}
+
+
+/* PDF upload success notification */
+
+[data-testid="stAlert"] {
+    background-color: #b7e4c7 !important;
+    border: 1px solid #88d3aa !important;
+    border-radius: 14px !important;
+}
+
+/* White success text */
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] div,
+[data-testid="stAlert"] span {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}
+
+/* White success icon */
+[data-testid="stAlert"] svg {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+}
+
+
